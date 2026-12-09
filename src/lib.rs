@@ -628,6 +628,12 @@ mod tests {
         ],
         grammar_id: "sas",
         language_ids: ["sas"],
+        samples: [
+            &SasParser::example("sas".to_string()).old,
+            &SasParser::example("sas".to_string()).new,
+        ],
+        exported_grammar_id: SasParser::grammar_id,
+        exported_language_ids: SasParser::language_ids,
     }
 
     #[test]
